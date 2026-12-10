@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kentaurus"
+version = "0.0.1"
+description = "Kentaurus: open-source analog IC design with git, CI and visual review (placeholder release)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "OpenIC LLC" }]
+classifiers = [
+  "Development Status :: 1 - Planning",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/openic-org/kentaurus"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kentaurus"]
